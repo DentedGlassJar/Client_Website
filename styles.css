@@ -5,8 +5,21 @@
     --text-color: #111827;
 }
 
-/* body {
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 80px;
+}
+body {
+    color: var(--text-color);
+    background-color: var(--background-color);
+}
 
+nav a {
+    color: var(--text-color);
+    text-decoration: none;
+    background-color: var(--primary-color);
+    padding: 10px 20px;
+    margin: 5px;
 }
 
 h1, h2, h3 {
@@ -25,8 +38,11 @@ a {
 
 }
 
+div {
 
+}
 
+header {
 
+}
 
-*/
