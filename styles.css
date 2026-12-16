@@ -153,7 +153,7 @@ footer {
 
 .hero h1 img {
     display: block;
-    width: clamp(150px, 50vw, 400px);
+    width: clamp(150px, 50vw, 325px);
     max-width: 100%;
     height: auto;
 }
@@ -189,6 +189,14 @@ footer {
     font-size: clamp(1.1rem, 2vw, 1.75rem);
     line-height: 1.4;
 }
+
+.update {
+    padding: 40px 20px;
+    text-align: center;
+    color: var(--text-color);
+    border: 2px solid var(--accent-color);
+}
+
 
 /* ------------------ Media Queries -------------- */
 
