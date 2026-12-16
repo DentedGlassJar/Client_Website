@@ -99,7 +99,6 @@ button a {
 }
 
 
-
 /* ---------- events ---------- */
 .events {
     max-width: 900px;
@@ -129,7 +128,6 @@ footer {
     color: var(--background-color);
     text-align: center;
     padding: 15px;
-    /* display: block; */
     flex-shrink: 0;
 }
 
@@ -161,13 +159,12 @@ footer {
     grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 16px;
     width: 100%;
-    max-width: 1200px;
+    max-width: 1500px;
     margin: 0 auto;
 }
 
 .hero-photos img {
     width: 100%;
-    height: clamp(280px, 32vw, 420px);
     aspect-ratio: 4 / 3;
     object-fit: cover;
 }
