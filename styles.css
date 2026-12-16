@@ -99,6 +99,52 @@ button a {
     border: 2px solid var(--primary-color);
 }
 
+/* ---------- past events ---------- */
+.past-events {
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+.past-event {
+    display: flex;
+    align-items: flex-start;
+    gap: 32px;
+}
+
+.past-event img {
+    flex: 0 0 38%;               
+    width: 38%;
+    max-width: 380px;
+    height: auto;                   
+    border: 2px solid var(--primary-color);
+}
+
+.past-event-text {
+    flex: 1;
+}
+
+.past-event-text h3 {
+    margin: 0 0 8px;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 8px;
+}
+
+.past-event-text p {
+    margin: 0 0 12px;
+    line-height: 1.5;
+    font-size: 1.1rem;
+}
+
+.event-date {
+    font-weight: bold;
+    color: var(--accent-color);
+}
+
 
 /* ---------- events ---------- */
 .events {
@@ -121,6 +167,26 @@ button a {
 .events a {
     color: var(--primary-color);
 }
+
+.past-h2 {
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--accent-color);
+    padding-bottom: 8px;
+}
+
+.events-header {
+    max-width: 1000px;
+    margin: 40px auto 16px;
+    padding: 0 20px 8px;
+    color: var(--primary-color);
+    border-bottom: 2px solid var(--primary-color);
+    text-align: center;
+    text-shadow: 1px 1px 1px var(--primary-color);
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    
+}
+
+
 
 
 /* ---------- footer ---------- */
@@ -234,7 +300,26 @@ footer {
         grid-template-columns: 1fr;
     }
 
+    .past-event {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    .past-event img {
+        flex: none;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .past-event-text h3 {
+        font-size: 1.15rem;
+    }
+
+    .past-event-text p {
+        font-size: 0.95rem;
+    }
 }
+
 
 @media (max-width: 560px) {
     .gallery {
@@ -242,10 +327,21 @@ footer {
         grid-template-rows: repeat(8, 350px);
     }
 
+    .past-events-gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: none;
+    }
+
     nav a {
         padding: 8px 20px;
         margin: 4px 0;
         display: block;
         text-align: center;
+    }
+}
+
+@media (min-width: 901px) {
+    .past-event:nth-child(even) {
+        flex-direction: row-reverse;
     }
 }
